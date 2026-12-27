@@ -1,3 +1,3 @@
 ## CloudFurm The Coding Company is back!
 
-![](https://komarev.com/ghpvc/?username=myadaultacc-netizen)
+![Profile Views](https://img.shields.io/badge/PROFILE%20VIEWS-20%2C000-8A2BE2?style=for-the-badge)
